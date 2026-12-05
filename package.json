@@ -1,0 +1,14 @@
+{
+  "name": "waterfilterreviews",
+  "version": "1.0.0",
+  "description": "Independent editorial reviews and side-by-side comparisons of the best countertop and under-sink reverse osmosis water filters for PFAS, lead, fluoride, and everyday drinking water.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "id": "aquatru-classic-countertop",
+    "rank": 1,
+    "featuredPick": true,
+    "award": "Best Overall Countertop",
+    "name": "AquaTru Classic Countertop RO",
+    "tagline": "Zero-plumbing countertop reverse osmosis independently IAPMO-certified to NSF 42, 53, 58, 401, and P473 against PFAS, lead, and fluoride.",
+    "categories": ["countertop", "pfas-certified"],
+    "installType": "Countertop (Plug-in, No Plumbing)",
+    "certifications": "IAPMO / NSF 42, 53, 58, 401 & P473",
+    "wasteRatio": "4:1 pure-to-concentrate",
+    "flowCapacity": "1 gallon tap tank (~12–15 min/batch)",
+    "storageVessel": "Removable 1-gal BPA-free Tritan tank",
+    "idealHousehold": "Renters, apartments & families of 1–4",
+    "searchQuery": "AquaTru Classic Countertop Reverse Osmosis Water Filter",
+    "reviewParagraphs": [
+      "The AquaTru Classic earns our overall countertop recommendation because it backs up its reverse osmosis claims with transparent, third-party IAPMO certifications rather than vague in-house lab marketing. Certified to NSF/ANSI standards 42, 53, 58, 401, and P473 for reducing 83+ regulated and emerging contaminants—including PFAS ('forever chemicals'), lead, chromium-6, arsenic, fluoride, nitrates, and trace pharmaceuticals—it brings true under-sink purification performance to apartments and rentals without drilling a single countertop hole or touching plumbing.",
+      "Setup literally means rinsing the pre-filter, RO membrane, and VOC carbon block, plugging it into a wall outlet, and filling the rear tap reservoir. Its four-stage patented Ultra-RO architecture achieves an efficient 4:1 pure-to-concentrate ratio—each gallon cycle leaves roughly a quart of mineral-rich brine in the rear bin that you discard (or pour onto outdoor houseplants) before refilling. The detachable front clean-water tank lifts right off to chill in the fridge, and twist-and-seal cartridges swap cleanly in under two minutes with an optional alkaline mineral boost carbon block available if you prefer crisp remineralized taste."
+    ],
+    "whoShouldBuy": "Renters, condo residents, and health-conscious families who want independently NSF-certified PFAS, lead, and fluoride reduction on day one with zero installation.",
+    "whoShouldSkip": "Large households cooking constantly who prefer unlimited tap-on-demand flow from a plumbed under-sink faucet, or buyers strictly avoiding any Tritan plastic contact.",
+    "pros": [
+      "Independently IAPMO-certified to NSF 42, 53, 58, 401, and P473 for 83+ contaminants",
+      "Zero plumbing required—unbox, flush, and purify drinking water in ten minutes",
+      "High 4:1 pure-to-concentrate efficiency dramatically lowers water waste",
+      "Optional alkaline VOC carbon filter restores smooth calcium and magnesium taste"
+    ],
+    "cons": [
+      "Front clean-water dispenser uses BPA-free Tritan plastic rather than glass",
+      "Must manually empty leftover concentrate water from the rear tank each refill",
+      "Footprint requires a dedicated 12 × 14 inch corner near an electrical outlet"
+    ]
+  },
+  {
+    "id": "waterdrop-g3p600-tankless",
+    "rank": 2,
+    "featuredPick": true,
+    "award": "Best Tankless Under-Sink",
+    "name": "Waterdrop G3P600 Tankless Under-Sink RO",
+    "tagline": "Fast 600 GPD instant tankless flow, 2:1 pure-to-drain efficiency, and a smart LED faucet with live TDS readings while freeing 70% of cabinet space.",
+    "categories": ["under-sink", "tankless", "pfas-certified"],
+    "installType": "Under-Sink Plumbed (Needs Outlet)",
+    "certifications": "NSF/ANSI 58, 42 & 372 Certified",
+    "wasteRatio": "2:1 pure-to-drain",
+    "flowCapacity": "600 GPD (8 oz cup in ~8 sec)",
+    "storageVessel": "Tankless (Direct On-Demand Flow)",
+    "idealHousehold": "Modern kitchens, daily cooks & families of 2–5",
+    "searchQuery": "Waterdrop G3P600 Tankless Reverse Osmosis System",
+    "reviewParagraphs": [
+      "Traditional under-sink reverse osmosis systems monopolize half your kitchen cabinet with a pressurized steel storage tank that slows to a trickle mid-dinner and can harbor stale standing water if left unused over vacations. The Waterdrop G3P600 eliminates that tank entirely. Powered by a quiet internal booster pump and an eight-stage composite filtration block, it delivers fresh-filtered RO water directly on demand at 600 gallons per day—filling an eight-ounce glass in roughly eight seconds and topping off pasta pots without waiting for a bladder tank to recharge.",
+      "NSF/ANSI 58 certification verifies real Total Dissolved Solids (TDS) and heavy-metal reduction, while the brushed smart drinking faucet displays real-time TDS purity and color-coded filter-life indicators right beside your main tap. Better yet, its 2:1 pure-to-drain ratio saves far more household water than older 1:4 membrane systems, and each of the three sealed twist-in cartridges swaps cleanly in three seconds without wrenches or spilled sump housings. Just verify that your under-sink cabinet already has a standard 120V electrical outlet (such as a garbage-disposal receptacle) before ordering."
+    ],
+    "whoShouldBuy": "Homeowners who want fast, unlimited under-sink RO water for drinking and cooking, crisp real-time TDS monitoring at the faucet, and effortless three-second twist-off filter swaps.",
+    "whoShouldSkip": "Kitchens without an accessible electrical outlet beneath the sink, or DIY budget purists who prefer generic non-proprietary replacement filters.",
+    "pros": [
+      "Tankless design saves roughly 70% of under-sink cabinet storage space",
+      "Brisk 600 GPD flow fills drinking glasses in ~8 seconds with zero stagnant tank water",
+      "NSF/ANSI 58 & 372 certified with live TDS purity readout built into the faucet",
+      "2:1 pure-to-drain ratio and mess-free 3-second twist-and-pull cartridge replacements"
+    ],
+    "cons": [
+      "Requires an active electrical power outlet underneath the kitchen sink",
+      "Uses proprietary Waterdrop replacement cartridges rather than generic housings",
+      "Internal booster pump creates a gentle low hum while actively dispensing water"
+    ]
+  },
+  {
+    "id": "apec-roes-50-essence",
+    "rank": 3,
+    "featuredPick": true,
+    "award": "Best Value Under-Sink",
+    "name": "APEC Water Systems ROES-50 Essence",
+    "tagline": "WQA Gold Seal certified 5-stage classic under-sink RO built with universal standard housings for ultra-low long-term filter ownership.",
+    "categories": ["under-sink", "pfas-certified", "value"],
+    "installType": "Under-Sink Plumbed (Zero Electricity)",
+    "certifications": "WQA Gold Seal (NSF/ANSI 58)",
+    "wasteRatio": "~3:1 to 4:1 drain-to-pure (line pressure dependent)",
+    "flowCapacity": "50 GPD + 4-gal pressurized storage tank",
+    "storageVessel": "Pre-pressurized 4-gal steel storage tank",
+    "idealHousehold": "Value-focused homeowners & power-outage resilience",
+    "searchQuery": "APEC Water Systems ROES-50 Essence Reverse Osmosis",
+    "reviewParagraphs": [
+      "While sleek tankless systems win on cabinet footprint, the APEC Water Systems ROES-50 Essence remains the undisputed champion of long-term reliability and low lifetime maintenance. Built around industry-standard 10-inch filter canisters and a WQA Gold Seal certified 50-GPD Dow Filmtec reverse osmosis membrane, it runs strictly on household water line pressure—requiring zero electricity beneath your sink, producing zero motor hum, and continuing to supply clean drinking water even during winter power outages.",
+      "Its five-stage filtration train (polypropylene sediment filter, dual extruded carbon blocks, 0.0001-micron RO membrane, and final coconut-shell carbon polishing filter) strips up to 99% of arsenic, lead, chlorine, fluoride, and dissolved solids while keeping replacement filter sets remarkably economical year after year because you are never locked into proprietary cartridges. The trade-offs are traditional: the pressurized storage tank claims substantial cabinet room, water waste runs higher than modern booster-pump tankless units, and annual filter swaps take 15 minutes with the included housing wrench."
+    ],
+    "whoShouldBuy": "Homeowners prioritizing WQA-certified purity, silent zero-electricity dependability, and affordable industry-standard replacement filters over the next decade.",
+    "whoShouldSkip": "Cramped under-sink cabinets without room for a 4-gallon storage tank, or drought-conscious households demanding 2:1 or 3:1 low-waste recovery ratios.",
+    "pros": [
+      "WQA Gold Seal certified against NSF/ANSI 58 with proven multi-decade mechanical simplicity",
+      "Runs silently on line water pressure alone—no under-sink electrical outlet required",
+      "Industry-standard 10-inch filter cartridges keep long-term replacement upkeep modest",
+      "Lead-free chrome drinking faucet and color-coded quick-connect tubing simplify DIY install"
+    ],
+    "cons": [
+      "4-gallon storage tank occupies significant under-sink cabinet space",
+      "Higher wastewater ratio (~3 to 4 gallons drained per gallon purified) than tankless rivals",
+      "Standard canister swaps take more time and wrench torque than quick-twist cartridges"
+    ]
+  },
+  {
+    "id": "aquatru-carafe-glass",
+    "rank": 4,
+    "featuredPick": false,
+    "award": "Best Plastic-Free Glass Carafe",
+    "name": "AquaTru Carafe Glass Countertop RO",
+    "tagline": "Purified water lands directly inside a detachable borosilicate glass pitcher—ideal for renters avoiding plastic contact with drinking water.",
+    "categories": ["countertop", "pfas-certified"],
+    "installType": "Countertop (Plug-in, No Plumbing)",
+    "certifications": "IAPMO / NSF 42, 53, 58, 401 & P473",
+    "wasteRatio": "3.5:1 pure-to-concentrate",
+    "flowCapacity": "64 oz borosilicate glass carafe (~10 min/batch)",
+    "storageVessel": "Removable 64 oz Borosilicate Glass Carafe",
+    "idealHousehold": "Plastic-conscious singles, couples & coffee brewers",
+    "searchQuery": "AquaTru Carafe Glass Countertop Reverse Osmosis Water Purifier",
+    "reviewParagraphs": [
+      "The single most common criticism of the original AquaTru Classic comes from readers who love certified reverse osmosis purity yet prefer their finished drinking water never sit in a plastic reservoir. The AquaTru Carafe solves that completely: purified water dispenses straight from the carbon post-filter into a heavy-walled 64-ounce borosilicate glass pitcher that lifts effortlessly off the compact base to pour at the dinner table or chill inside a refrigerator door.",
+      "It preserves the same independent IAPMO certifications (NSF 42, 53, 58, 401, and P473) for PFAS, lead, fluoride, chromium-6, and microplastics while trimming the countertop footprint noticeably compared to the larger Classic. An optional mineral-boost carbon cartridge is available to add balanced alkalinity back into the glass carafe, making it a favorite among pour-over coffee and tea enthusiasts. Just note its smaller 64-ounce batch volume: couples and solo renters love its sleek proportions, whereas a four-person family will refill it multiple times a day."
+    ],
+    "whoShouldBuy": "Singles, couples, and microplastic-conscious renters who want independently NSF-certified RO water stored strictly inside clean borosilicate glass.",
+    "whoShouldSkip": "Large families going through three or more gallons of drinking and cooking water daily who would tire of refilling a 64-ounce pitcher.",
+    "pros": [
+      "Purified water stores directly in a dishwasher-safe 64 oz borosilicate glass carafe",
+      "Full IAPMO certification across NSF 42, 53, 58, 401, and P473 standards",
+      "More compact countertop depth and width than the full-size AquaTru Classic",
+      "Clean, quiet filtration cycle with smart filter-life status indicators"
+    ],
+    "cons": [
+      "64 oz capacity requires frequent refills for families of three or more",
+      "Glass pitcher is heavier and requires careful handling around stone sinks",
+      "Proprietary dual-stage pre/carbon and RO cartridges"
+    ]
+  },
+  {
+    "id": "waterdrop-a1-hot-cold",
+    "rank": 5,
+    "featuredPick": false,
+    "award": "Best Instant Hot & Cold Dispenser",
+    "name": "Waterdrop A1 Hot & Cold Countertop RO",
+    "tagline": "All-in-one countertop RO purifier with a real refrigerator-grade compressor chiller, instant hot tea/coffee dispenser, and built-in UV-C LED.",
+    "categories": ["countertop", "tankless"],
+    "installType": "Countertop (Plug-in, No Plumbing)",
+    "certifications": "SGS Tested & NSF/ANSI 372 Lead-Free",
+    "wasteRatio": "3:1 pure-to-drain",
+    "flowCapacity": "6 temp settings (41°F chilled to 203°F hot)",
+    "storageVessel": "Internal chilled tank + dual removable raw tanks",
+    "idealHousehold": "Tea lovers, parents preparing formula & home offices",
+    "searchQuery": "Waterdrop A1 Countertop Reverse Osmosis Hot Cold Water Dispenser",
+    "reviewParagraphs": [
+      "Most countertop water purifiers only dispense room-temperature water, leaving you juggling ice trays and an electric kettle beside the purifier. The Waterdrop A1 replaces all three appliances in one polished countertop tower. Using an actual refrigerant compressor rather than a weak thermoelectric plate, it chills pure RO water down to a crisp 41°F while an instant heating element delivers precision hot water up to 203°F in seconds across six selectable temperature presets—covering cold hydration, warm baby formula, delicate green tea, and pour-over coffee.",
+      "Its OLED display tracks incoming tap TDS versus purified TDS at a glance, a built-in UV-C LED sanitizes the internal water path continuously, and a child-safety lock protects the hot-water dispense button. Because it packs a full compressor, heater, and multi-stage RO membrane inside a single housing, it is significantly taller and deeper than glass-carafe purifiers like the AquaTru Carafe or Bluevua Lite—measure your upper cabinet clearance carefully before placing it under kitchen cupboards."
+    ],
+    "whoShouldBuy": "Tea and coffee households, new parents making warm bottles at midnight, and home offices that want crisp 41°F chilled water and instant boiling water without plumbing.",
+    "whoShouldSkip": "Small kitchens with low upper cabinets or shoppers seeking independent full-suite NSF 58/53/401 certification rather than SGS lab verification.",
+    "pros": [
+      "Real compressor chiller delivers genuinely cold 41°F water on demand",
+      "Six instant temperature presets replace an electric kettle and ice pitcher",
+      "Built-in UV-C LED sterilization and safety lock on hot-water dispensing",
+      "Clear OLED screen displays live tap vs. filtered TDS and cup volume"
+    ],
+    "cons": [
+      "Tall, substantial chassis requires generous countertop depth and overhead clearance",
+      "Compressor hums intermittently while chilling water to 41°F",
+      "Lacks independent IAPMO NSF 53/401/P473 certification compared to AquaTru"
+    ]
+  },
+  {
+    "id": "bluevua-ro100ropot-lite",
+    "rank": 6,
+    "featuredPick": false,
+    "award": "Best Compact Apartment Countertop",
+    "name": "Bluevua RO100ROPOT-Lite Countertop",
+    "tagline": "Featherweight slim countertop RO with a borosilicate glass carafe, rapid 5-minute batch speed, and optional mineral remineralization.",
+    "categories": ["countertop", "value"],
+    "installType": "Countertop (Plug-in, No Plumbing)",
+    "certifications": "SGS Tested to NSF/ANSI 58 & WQA-Certified Media",
+    "wasteRatio": "3:1 pure-to-concentrate",
+    "flowCapacity": "100 GPD (58 oz glass carafe in ~5–6 min)",
+    "storageVessel": "Removable 58 oz Borosilicate Glass Carafe",
+    "idealHousehold": "Studios, dorms, RVs & budget-smart renters",
+    "searchQuery": "Bluevua RO100ROPOT-Lite Countertop Reverse Osmosis Water Filter",
+    "reviewParagraphs": [
+      "Renters in tight studio kitchens often pass on countertop reverse osmosis because flagship dispensers eat up half a counter. The Bluevua RO100ROPOT-Lite trims the format down to the width of a slim coffee maker while keeping the marquee details buyers actually care about: a single four-in-one twist-lock filter cartridge with a 0.0001-micron RO membrane, a borosilicate glass serving carafe that keeps filtered water completely free of plastic storage, and a quick five-to-six-minute filtration cycle that outpaces slower batch countertop units.",
+      "Bluevua also offers an optional remineralization fruit-and-mineral chamber that slips neatly into the carafe lid for drinkers who miss the slightly crisp mineral mouthfeel of mountain spring water. Where it makes sensible trade-offs for its approachable tier is filtration breadth and certification scope: while tested by SGS against NSF/ANSI 58 standards for TDS, lead, and PFAS reduction, it does not carry the full five-standard third-party IAPMO seal of the AquaTru Classic, and its 58-ounce carafe is clearly scaled for one to two drinkers rather than a busy family."
+    ],
+    "whoShouldBuy": "Studio apartment dwellers, college dorms, RV travelers, and budget-minded couples wanting sleek glass-carafe RO filtration in minimal counter space.",
+    "whoShouldSkip": "Buyers who insist on formal IAPMO NSF 53/58/401/P473 badges or large families needing full-gallon batch capacity.",
+    "pros": [
+      "Slim coffee-maker footprint slides easily into cramped studio kitchens and RVs",
+      "Purifies into a clean borosilicate glass carafe in roughly 5 to 6 minutes",
+      "Single all-in-one twist cartridge makes annual filter maintenance dead simple",
+      "Optional remineralization pack restores smooth mineral taste and balanced pH"
+    ],
+    "cons": [
+      "Compact 58 oz glass pitcher suits solo drinkers and couples better than large families",
+      "Relies on SGS lab testing rather than full multi-standard IAPMO NSF seals",
+      "Single rear tank shares feed and concentrate water—must empty completely between batches"
+    ]
+  },
+  {
+    "id": "waterdrop-g3p800-tankless",
+    "rank": 7,
+    "featuredPick": false,
+    "award": "Best for Large Families",
+    "name": "Waterdrop G3P800 High-Flow Tankless RO",
+    "tagline": "Blistering 800 GPD flow, class-leading 3:1 low-waste drain efficiency, and automatic UV-C LED sterilization for heavy kitchen use.",
+    "categories": ["under-sink", "tankless", "pfas-certified"],
+    "installType": "Under-Sink Plumbed (Needs Outlet)",
+    "certifications": "NSF/ANSI 58, 42 & 372 Certified + UV LED",
+    "wasteRatio": "3:1 pure-to-drain",
+    "flowCapacity": "800 GPD (8 oz cup in ~6 sec)",
+    "storageVessel": "Tankless (High-Flow Direct Output)",
+    "idealHousehold": "Large families (4–7+), avid cooks & pot fillers",
+    "searchQuery": "Waterdrop G3P800 Tankless Reverse Osmosis System",
+    "reviewParagraphs": [
+      "Stepping up from the G3P600 to the Waterdrop G3P800 brings three meaningful engineering upgrades tailored specifically for large households and heavy home cooks: an 800-gallon-per-day membrane that fills a drinking glass in roughly six seconds (and fills stockpots noticeably faster), an upgraded 3:1 pure-to-drain ratio that cuts wastewater by a third compared to 2:1 models, and an integrated automatic UV-C LED sterilizer built right into the final water outlet that activates whenever water flows.",
+      "Like its G3P600 sibling, the G3P800 carries independent NSF/ANSI 58, 42, and 372 certifications, packs everything into a clean tankless enclosure that leaves your under-sink cabinet wide open for trash bins and cleaning supplies, and pairs with Waterdrop's smart LED faucet showing instant TDS purity. For a couple filling two water bottles a day, the G3P600 is already plenty fast—but for families of four or more refilling sports jugs, ice makers, and soup pots all evening, the G3P800's flow rate and 3:1 water conservation genuinely shine."
+    ],
+    "whoShouldBuy": "Families of four or more, heavy soup and pasta cooks, well-water supplementers wanting extra UV-C peace of mind, and eco-minded homeowners chasing 3:1 water efficiency.",
+    "whoShouldSkip": "Small 1–2 person households that will not notice the extra two seconds of cup-fill speed over the G3P600, or sinks without an under-cabinet power outlet.",
+    "pros": [
+      "Rapid 800 GPD tankless output fills glasses in ~6 seconds and handles large cooking pots",
+      "Class-leading 3:1 pure-to-drain ratio minimizes household drain waste",
+      "Integrated automatic UV-C LED sterilizer adds an extra microbiological safety barrier",
+      "NSF/ANSI 58, 42 & 372 certified with smart faucet TDS monitoring and 3-second twist filters"
+    ],
+    "cons": [
+      "Higher upfront and replacement filter investment than classic tank systems like APEC",
+      "Requires a grounded under-sink electrical receptacle for the booster pump and UV LED",
+      "Proprietary filter cartridges must be sourced directly through Waterdrop listings"
+    ]
+  }
+]
